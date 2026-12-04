@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria</title>
+
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f4f4; 
+    padding: 40px; 
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+.galeria img {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover; 
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .galeria {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 480px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <header class="header">
+
+        <nav class="menu">
+            <a href="#inicio">A leveda</a>
+            <a href="#sobre">Cursos</a>
+            <a href="#assinaturas">Assinaturas</a>
+
+            <div class="logo">
+                <img src="logo.jpg" alt="Logo Leveda">
+            </div>
+
+            <a href="#fornadas">Fornadas</a>
+        </nav>
+
+        <section class="banner" id="inicio">
+            <div class="banner-texto">
+                <h3>Pães e doces orgânicos e de qualidade</h3>
+                <h1>Fermentação natural</h1>
+                <a href="#sobre" class="botao">Conheça a Leveda</a>
+            </div>
+        </section>
+
+    </header>
+
+
+    <section class="sobre" id="sobre">
+
+        <div class="sobre-imagem">
+            <img src="pao.jpg" alt="Pães artesanais">
+        </div>
+
+        <div class="sobre-texto">
+            <h2>10 motivos para comer pão de fermentação natural</h2>
+
+            <p>
+                O fermento natural é uma mistura de farinha e água
+                que entram em contato com fungos e bactérias boas.
+                O sabor é muito melhor do que pães feitos com
+                fermento industrial.
+            </p>
+
+            <a href="#" class="botao">Leia mais</a>
+        </div>
+
+    </section>
+
+    <section class="beneficios">
+
+        <div class="beneficio">
+            <h2>Sustentável</h2>
+            <p>Incentivo ao agricultor familiar.</p>
+        </div>
+
+        <div class="beneficio">
+            <h2>Orgânico</h2>
+            <p>Sem agrotóxicos, melhoradores e outras químicas.</p>
+        </div>
+
+        <div class="beneficio">
+            <h2>Saudável</h2>
+            <p>Ingredientes naturais e selecionados.</p>
+        </div>
+
+    </section>
+
+    <section class="cursos" id="cursos">
+
+        <div class="curso-texto">
+            <h2>Curso presencial de pão com fermento natural</h2>
+            <p>
+                Aprenda a produzir pães artesanais utilizando
+                técnicas de fermentação natural.
+            </p>
+            <a href="#" class="botao">Sobre o curso</a>
+        </div>
+
+        <div class="curso-imagem">
+            <img src="cozinha.jpg" alt="Curso de pães">
+        </div>
+
+    </section>
+
+    <section class="depoimentos">
+
+        <h2>O que os nossos alunos comentam</h2>
+
+        <div class="depoimento-container">
+
+            <div class="depoimento">
+                <h3>★★★★★</h3>
+                <p>
+                    Adorei te conhecer e poder ter participado
+                    do seu curso. Foi uma experiência incrível!
+                </p>
+                <h4>Marco Galvão</h4>
+                <span>Empresário</span>
+            </div>
+
+            <div class="depoimento">
+                <h3>★★★★★</h3>
+                <p>
+                    Foi ótimo o curso. É muito bom poder aprender
+                    sobre a produção de pães naturais.
+                </p>
+                <h4>Alex Rocco</h4>
+                <span>Publicitário</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="instagram">
+        <h2>Instagram</h2>
+        <a href="https://www.instagram.com/leveda.pao/">
+            @leveda.pao
+        </a>
+    </section>
+
+
+
+<section class="instagram-galeria">
+
+    <div class="galeria">
+
+        <img src="p1.jpg" alt="Pães artesanais">
+
+        <img src="p2.jpg" alt="Pães naturais">
+
+        <img src="p3.jpg" alt="Produtos Leveda">
+
+        <img src="p4.jpg" alt="Fermentação natural">
+
+        <img src="p5.jpg" alt="Pães artesanais">
+
+        <img src="p6.jpg" alt="Padaria natural">
+
+    </div>
+
+</section>
+
+    <footer class="footer" id="contato">
+
+        <div class="footer-logo">
+            <img src="logo.jpg" alt="Leveda">
+        </div>
+
+        <div class="footer-links">
+            <a href="#sobre">A Leveda</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#">Contato</a>
+            <a href="#">Trabalhe conosco</a>
+            <a href="#">Parceiros Leveda</a>
+        </div>
+
+        <p>© 2026 Leveda Padaria Natural.</p>
+
+    </footer>
+
+</body>
+</html>
